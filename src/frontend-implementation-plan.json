@@ -1,0 +1,175 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "FahimKT YouTube channel promotional website (frontend)",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Build a responsive single-page homepage with hero, channel link CTA, inline YouTube embed, and About/Content/Links sections.",
+      "acceptanceCriteria": [
+        "Homepage renders without errors and is responsive on mobile and desktop.",
+        "The YouTube channel link opens the provided URL.",
+        "At least one embedded YouTube player/embedded content section is present and functional without requiring any API keys.",
+        "Page includes clearly labeled English sections: About, Content/What to Expect, Links."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "create",
+          "description": "Create the main single-page layout (header/nav, hero with CTA, embedded YouTube section via iframe, About, Content/What to Expect, Links, and footer). Use shadcn-ui components (e.g., Button/Card/Dialog) if present to standardize CTAs/cards/modal; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/Header.tsx",
+          "operation": "create",
+          "description": "Add a responsive header with logo, anchored navigation links to page sections, and a prominent YouTube channel button/link. Use shadcn-ui Button if available; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/Footer.tsx",
+          "operation": "create",
+          "description": "Add a footer that repeats the logo and key links (including the YouTube channel URL) and matches site styling. Use shadcn-ui components if available; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/YouTubeEmbed.tsx",
+          "operation": "create",
+          "description": "Create a reusable YouTube embed component that accepts a YouTube video URL or ID and renders a standard responsive iframe embed without any API key usage."
+        },
+        {
+          "path": "frontend/src/lib/youtube.ts",
+          "operation": "create",
+          "description": "Add small helpers to normalize YouTube watch/share URLs into an embeddable URL format for iframe usage (no API calls)."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Add a maintainable Videos section with a curated list of at least 6 videos and a play action that embeds or opens on YouTube.",
+      "acceptanceCriteria": [
+        "Videos section displays at least 6 video items (titles + links).",
+        "Clicking a video item plays it via embed or opens the corresponding YouTube watch page.",
+        "No API keys are required to build or run the site."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/content/videos.ts",
+          "operation": "create",
+          "description": "Create a curated, maintainable list of at least 6 video entries (title + YouTube URL) sourced manually from the channel, with a structure intended for easy future edits."
+        },
+        {
+          "path": "frontend/src/components/VideosSection.tsx",
+          "operation": "create",
+          "description": "Implement the Videos section UI rendering the curated list as responsive cards/rows with titles and a play action. Use shadcn-ui Card/Button if available for consistent styling; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/VideoPlayerModal.tsx",
+          "operation": "create",
+          "description": "Add a simple inline modal (or expandable inline player) that opens an embedded YouTube iframe for the selected video; provide a fallback action to open the video on YouTube. Use shadcn-ui Dialog if available; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire the Videos section into the homepage, connecting video selection state to the modal/inline player behavior."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Apply a cohesive charcoal + warm amber visual theme with consistent typography, spacing, and component styling across the page.",
+      "acceptanceCriteria": [
+        "Site has a consistent theme (backgrounds, text, buttons, cards, spacing) across all sections.",
+        "Primary accent color is not predominantly blue or purple.",
+        "Navigation and footer match the same design system as the rest of the page."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "create",
+          "description": "Add global styling and theme tokens (CSS variables and Tailwind base layers) to establish a dark charcoal foundation with warm amber accents, consistent typography, and reusable utility patterns for section spacing and cards."
+        },
+        {
+          "path": "frontend/index.html",
+          "operation": "modify",
+          "description": "Ensure the document is set up to default to the intended dark theme (e.g., applying the appropriate class on the root element) so the charcoal/amber theme is consistently applied."
+        },
+        {
+          "path": "frontend/src/components/Header.tsx",
+          "operation": "modify",
+          "description": "Align header styling (background, borders, button styles, spacing) to the global theme. Use shadcn-ui styling conventions if using shadcn-ui components; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/Footer.tsx",
+          "operation": "modify",
+          "description": "Align footer styling (background, borders, typography, links) to the global theme. Use shadcn-ui styling conventions if using shadcn-ui components; verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Add basic SEO and social share metadata (title, description, Open Graph, Twitter) referencing FahimKT and the YouTube channel URL.",
+      "acceptanceCriteria": [
+        "Browser tab title references “FahimKT”.",
+        "Meta description is present and in English.",
+        "Social preview tags (Open Graph/Twitter cards) are present with a title and description.",
+        "The provided channel URL is referenced either in metadata or clearly visible on the page."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/index.html",
+          "operation": "modify",
+          "description": "Update document metadata: set title to reference FahimKT, add English meta description, add Open Graph and Twitter card meta tags, and include the channel URL in metadata (and ensure it remains visible in-page via header/links section)."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Ensure the provided channel URL is clearly visible in the UI (e.g., in the Links section and/or footer) and that section headings remain in English."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Add and render required generated image assets (logo, hero graphic, favicon) from frontend/public/assets/generated.",
+      "acceptanceCriteria": [
+        "Generated images exist in frontend/public/assets/generated with the specified filenames.",
+        "Logo appears in the header and footer.",
+        "Hero image/graphic is visible in the hero section.",
+        "Favicon is set and visible in the browser tab."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/assets/generated/fahimkt-logo.dim_512x512.png",
+          "operation": "create",
+          "description": "Add the generated FK logo mark asset at the required path so it can be referenced by header/footer UI."
+        },
+        {
+          "path": "frontend/public/assets/generated/fahimkt-hero-bg.dim_1920x1080.png",
+          "operation": "create",
+          "description": "Add the generated hero background graphic at the required path so it can be used in the hero section."
+        },
+        {
+          "path": "frontend/public/assets/generated/fahimkt-favicon.dim_64x64.png",
+          "operation": "create",
+          "description": "Add the generated favicon asset at the required path so it can be set in the HTML head."
+        },
+        {
+          "path": "frontend/index.html",
+          "operation": "modify",
+          "description": "Wire the favicon using frontend/public/assets/generated/fahimkt-favicon.dim_64x64.png and optionally add social preview image tags referencing frontend/public/assets/generated/fahimkt-hero-bg.dim_1920x1080.png."
+        },
+        {
+          "path": "frontend/src/components/Header.tsx",
+          "operation": "modify",
+          "description": "Render the header logo using frontend/public/assets/generated/fahimkt-logo.dim_512x512.png (with appropriate sizing for responsiveness)."
+        },
+        {
+          "path": "frontend/src/components/Footer.tsx",
+          "operation": "modify",
+          "description": "Render the footer logo using frontend/public/assets/generated/fahimkt-logo.dim_512x512.png (with appropriate sizing)."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Render the hero background/graphic using frontend/public/assets/generated/fahimkt-hero-bg.dim_1920x1080.png within the hero section while preserving readability and contrast."
+        }
+      ]
+    }
+  ]
+}

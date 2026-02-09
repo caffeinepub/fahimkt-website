@@ -1,0 +1,135 @@
+{
+  "kind": "build_request",
+  "title": "FahimKT YouTube channel promotional website",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a responsive promotional website for FahimKT based on the provided YouTube channel URL (https://youtube.com/@fahimkt-f4m?si=Qzw46HLL_XcjYIA3), including a clear homepage layout with: (1) a hero section introducing FahimKT, (2) a prominent button/link to the YouTube channel, (3) an embedded YouTube section that lets visitors watch the channel content inline (using standard YouTube embed/iframe approaches that do not require an API key), and (4) simple sections for “About”, “Content / What to Expect”, and “Links”.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "make a fahimkt website. Here is the url link https://youtube.com/@fahimkt-f4m?si=Qzw46HLL_XcjYIA3"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Homepage renders without errors and is responsive on mobile and desktop.",
+        "The YouTube channel link opens the provided URL.",
+        "At least one embedded YouTube player/embedded content section is present and functional without requiring any API keys.",
+        "Page includes clearly labeled English sections: About, Content/What to Expect, Links."
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Add a simple “Videos” section that showcases multiple video entries derived from the channel link using a maintainable approach that works without a YouTube Data API key (e.g., a curated list of video URLs/titles managed in the frontend). Each entry must render a title and a play action that opens an embedded player (inline modal or inline expansion) or navigates to YouTube.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "make a fahimkt website."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Videos section displays at least 6 video items (titles + links).",
+        "Clicking a video item plays it via embed or opens the corresponding YouTube watch page.",
+        "No API keys are required to build or run the site."
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Apply a coherent visual theme across the site (colors, typography, spacing, and components) suitable for a creator/YouTube channel landing page. Use a distinct style that is not blue/purple-led; for example, a dark charcoal base with warm amber accents and high-contrast typography. Ensure consistent styling for buttons, section headers, cards, and the navigation/footer.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "make a fahimkt website."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Site has a consistent theme (backgrounds, text, buttons, cards, spacing) across all sections.",
+        "Primary accent color is not predominantly blue or purple.",
+        "Navigation and footer match the same design system as the rest of the page."
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Add basic SEO and share metadata for the site (page title, description, and social preview meta tags) using English text that references FahimKT and the YouTube channel, and ensure the channel URL is included somewhere in the metadata or visible content.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Here is the url link https://youtube.com/@fahimkt-f4m?si=Qzw46HLL_XcjYIA3"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Browser tab title references “FahimKT”.",
+        "Meta description is present and in English.",
+        "Social preview tags (Open Graph/Twitter cards) are present with a title and description.",
+        "The provided channel URL is referenced either in metadata or clearly visible on the page."
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Add required generated image assets to the project under frontend/public/assets/generated and render them in the UI (logo in header/footer, hero background or hero graphic on the homepage, and favicon).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "make a fahimkt website."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Generated images exist in frontend/public/assets/generated with the specified filenames.",
+        "Logo appears in the header and footer.",
+        "Hero image/graphic is visible in the hero section.",
+        "Favicon is set and visible in the browser tab."
+      ]
+    }
+  ],
+  "constraints": [
+    "Use English for any user-facing text.",
+    "Do not require YouTube Data API keys or other third-party auth/integrations.",
+    "Frontend immutable paths (frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useInternetIdentity.tsx, frontend/src/hooks/useActor.ts, frontend/src/main.tsx, frontend/src/components/ui) must not be edited; compose UI using existing components as needed."
+  ],
+  "nonGoals": [
+    "Building a full YouTube analytics dashboard.",
+    "Implementing real-time chat or live streaming features.",
+    "Adding third-party authentication beyond Internet Identity.",
+    "Automated fetching of full channel/video metadata via YouTube Data API without a provided API key."
+  ],
+  "imageRequirements": {
+    "required": [
+      "Creator logo mark with bold initials “FK” in a modern minimal style (fahimkt-logo.dim_512x512.png)",
+      "Wide hero background graphic with abstract shapes and subtle texture, dark charcoal base with warm amber accents (fahimkt-hero-bg.dim_1920x1080.png)",
+      "Simple favicon version of the FK mark, high contrast (fahimkt-favicon.dim_64x64.png)"
+    ],
+    "edits": []
+  },
+  "userProfileUpdate": {
+    "goalsToAdd": [
+      "Build a promotional website for the FahimKT YouTube channel that embeds videos and highlights channel info."
+    ],
+    "goalsToRemove": [],
+    "preferencesToAdd": [
+      "User-facing text should be in English."
+    ],
+    "preferencesToRemove": [],
+    "miscToAdd": [
+      "YouTube channel URL: https://youtube.com/@fahimkt-f4m?si=Qzw46HLL_XcjYIA3"
+    ],
+    "miscToRemove": [],
+    "fieldsToSet": {},
+    "fieldsToDelete": []
+  }
+}

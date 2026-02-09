@@ -1,0 +1,22 @@
+{
+  "backend/main.mo": "Empty Motoko actor with no backend logic.",
+  "feature_evidence.json": "Metadata describing implemented features, related files, components, and test IDs.",
+  "frontend-file-summaries.txt": "Prewritten summaries of all frontend source files for quick reference.",
+  "frontend/index.css": "Global Tailwind CSS setup defining OKLCH-based color variables and dark mode styles.",
+  "frontend/index.html": "Main HTML entry with SEO metadata, Open Graph tags, favicon, and script mount point.",
+  "frontend/src/App.tsx": "Main React app rendering hero, featured video, about, and videos sections with modal player control.",
+  "frontend/src/components/Footer.tsx": "Footer with logo, quick links, social link, and attribution bar.",
+  "frontend/src/components/Header.tsx": "Responsive header with scroll effects, smooth section navigation, and mobile menu.",
+  "frontend/src/components/VideoPlayerModal.tsx": "Fullscreen modal that plays a YouTube video and closes on escape or background click.",
+  "frontend/src/components/VideosSection.tsx": "Renders a grid of video cards from a static list and triggers a callback with the video URL when selected.",
+  "frontend/src/components/YouTubeEmbed.tsx": "Embeds a YouTube video using an extracted video ID and shows an error state for invalid URLs.",
+  "frontend/src/content/videos.ts": "Defines a Video interface and exports a hardcoded list of video titles and URLs.",
+  "frontend/src/hooks/useActor.ts": "Creates and manages a backend actor tied to the user's Internet Identity and refreshes dependent queries when it changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Provides context and hooks for managing Internet Identity authentication, login state, and stored identities.",
+  "frontend/src/hooks/useQueries.ts": "Placeholder file for future backend-related React Query hooks.",
+  "frontend/src/index.css": "Sets global Tailwind styles, color variables, and base typography for light and dark modes.",
+  "frontend/src/lib/youtube.ts": "Utility functions to extract YouTube video IDs and generate embed URLs from various link formats.",
+  "frontend/src/main.tsx": "Bootstraps the React app with QueryClientProvider and InternetIdentityProvider.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending theme colors, utilities, and enabling plugins.",
+  "project_state.json": "Metadata describing project state, requirements, features, and image assets for the FahimKT site."
+}

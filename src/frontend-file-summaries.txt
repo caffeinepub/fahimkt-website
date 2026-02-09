@@ -1,0 +1,14 @@
+{
+  "frontend/src/App.tsx": "Main application component with hero section, featured video embed, about section, videos grid, content highlights, and links section with modal video player state management.",
+  "frontend/src/components/Header.tsx": "Responsive header component with logo, smooth-scroll navigation, mobile menu, and subscribe CTA button with scroll-based styling transitions.",
+  "frontend/src/components/Footer.tsx": "Footer component displaying logo, quick links, social connections, and attribution with caffeine.ai branding.",
+  "frontend/src/components/YouTubeEmbed.tsx": "Reusable YouTube video embed component that extracts video IDs and renders responsive iframe players.",
+  "frontend/src/components/VideosSection.tsx": "Grid layout component displaying curated video cards with play buttons that trigger video selection.",
+  "frontend/src/components/VideoPlayerModal.tsx": "Full-screen modal overlay component for playing selected YouTube videos with escape key and click-outside-to-close functionality.",
+  "frontend/src/content/videos.ts": "Curated list of 6 video entries with titles and YouTube URLs for easy content management.",
+  "frontend/src/lib/youtube.ts": "Utility functions for extracting YouTube video IDs from various URL formats and generating embed URLs.",
+  "frontend/src/hooks/useQueries.ts": "Placeholder file for future React Query hooks to interact with backend (currently empty as backend has no functionality).",
+  "frontend/src/index.css": "Global styles with OKLCH-based dark charcoal and warm amber color system, smooth scrolling, and typography settings.",
+  "frontend/index.html": "HTML entry point with SEO metadata, Open Graph tags, Twitter cards, favicon, and dark mode class applied to root element.",
+  "frontend/tailwind.config.js": "Tailwind configuration with extended color tokens, border radius, shadows, and animation utilities matching the design system."
+}

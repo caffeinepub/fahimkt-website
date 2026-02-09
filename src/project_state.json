@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Create a FahimKT promotional website based on the provided YouTube channel, showcasing channel info and videos in a clean layout.",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Creator logo mark with bold initials “FK” in a modern minimal style (fahimkt-logo.dim_512x512.png)\n- Wide hero background graphic with abstract shapes and subtle texture, dark charcoal base with warm amber accents (fahimkt-hero-bg.dim_1920x1080.png)\n- Simple favicon version of the FK mark, high contrast (fahimkt-favicon.dim_64x64.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-responsive-promotional-website-for-fahimkt-based-on-the-provided-youtube-channel-url-https-youtube-com-fahimkt-f4m-si-qzw46hll-xcjyia3-including-a-clear-homepage-layout-with-1-a-hero-section-introducing-fahimkt-2-a-prominent-button-link-to-the-youtube-channel-3-an-embedded-youtube-section-that-lets-visitors-watch-the-channel-content-inline-using-standard-youtube-embed-iframe-approaches-that-do-not-require-an-api-key-and-4-simple-sections-for-about-content-what-to-expect-and-links",
+      "title": "Create a responsive promotional website for FahimKT based on the provided YouTube channel URL (https://youtube.com/@fahimkt-f4m?si=Qzw46HLL_XcjYIA3), including a clear homepage layout with: (1) a hero section introducing FahimKT, (2) a prominent button/link to the YouTube channel, (3) an embedded YouTube section that lets visitors watch the channel content inline (using standard YouTube embed/iframe approaches that do not require an API key), and (4) simple sections for “About”, “Content / What to Expect”, and “Links”.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-simple-videos-section-that-showcases-multiple-video-entries-derived-from-the-channel-link-using-a-maintainable-approach-that-works-without-a-youtube-data-api-key-e-g-a-curated-list-of-video-urls-titles-managed-in-the-frontend-each-entry-must-render-a-title-and-a-play-action-that-opens-an-embedded-player-inline-modal-or-inline-expansion-or-navigates-to-youtube",
+      "title": "Add a simple “Videos” section that showcases multiple video entries derived from the channel link using a maintainable approach that works without a YouTube Data API key (e.g., a curated list of video URLs/titles managed in the frontend). Each entry must render a title and a play action that opens an embedded player (inline modal or inline expansion) or navigates to YouTube.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-coherent-visual-theme-across-the-site-colors-typography-spacing-and-components-suitable-for-a-creator-youtube-channel-landing-page-use-a-distinct-style-that-is-not-blue-purple-led-for-example-a-dark-charcoal-base-with-warm-amber-accents-and-high-contrast-typography-ensure-consistent-styling-for-buttons-section-headers-cards-and-the-navigation-footer",
+      "title": "Apply a coherent visual theme across the site (colors, typography, spacing, and components) suitable for a creator/YouTube channel landing page. Use a distinct style that is not blue/purple-led; for example, a dark charcoal base with warm amber accents and high-contrast typography. Ensure consistent styling for buttons, section headers, cards, and the navigation/footer.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-basic-seo-and-share-metadata-for-the-site-page-title-description-and-social-preview-meta-tags-using-english-text-that-references-fahimkt-and-the-youtube-channel-and-ensure-the-channel-url-is-included-somewhere-in-the-metadata-or-visible-content",
+      "title": "Add basic SEO and share metadata for the site (page title, description, and social preview meta tags) using English text that references FahimKT and the YouTube channel, and ensure the channel URL is included somewhere in the metadata or visible content.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-required-generated-image-assets-to-the-project-under-frontend-public-assets-generated-and-render-them-in-the-ui-logo-in-header-footer-hero-background-or-hero-graphic-on-the-homepage-and-favicon",
+      "title": "Add required generated image assets to the project under frontend/public/assets/generated and render them in the UI (logo in header/footer, hero background or hero graphic on the homepage, and favicon).",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Build a FahimKT website using the provided YouTube channel link (show channel info and videos in a clean layout)",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "FahimKT website",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

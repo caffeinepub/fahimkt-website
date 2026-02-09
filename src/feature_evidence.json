@@ -1,0 +1,109 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-responsive-promotional-website-for-fahimkt-based-on-the-provided-youtube-channel-url-https-youtube-com-fahimkt-f4m-si-qzw46hll-xcjyia3-including-a-clear-homepage-layout-with-1-a-hero-section-introducing-fahimkt-2-a-prominent-button-link-to-the-youtube-channel-3-an-embedded-youtube-section-that-lets-visitors-watch-the-channel-content-inline-using-standard-youtube-embed-iframe-approaches-that-do-not-require-an-api-key-and-4-simple-sections-for-about-content-what-to-expect-and-links",
+      "featureTitle": "Create a responsive promotional website for FahimKT based on the provided YouTube channel URL (https://youtube.com/@fahimkt-f4m?si=Qzw46HLL_XcjYIA3), including a clear homepage layout with: (1) a hero section introducing FahimKT, (2) a prominent button/link to the YouTube channel, (3) an embedded YouTube section that lets visitors watch the channel content inline (using standard YouTube embed/iframe approaches that do not require an API key), and (4) simple sections for “About”, “Content / What to Expect”, and “Links”.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/Footer.tsx",
+        "frontend/src/components/Header.tsx",
+        "frontend/src/components/YouTubeEmbed.tsx",
+        "frontend/src/lib/youtube.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-simple-videos-section-that-showcases-multiple-video-entries-derived-from-the-channel-link-using-a-maintainable-approach-that-works-without-a-youtube-data-api-key-e-g-a-curated-list-of-video-urls-titles-managed-in-the-frontend-each-entry-must-render-a-title-and-a-play-action-that-opens-an-embedded-player-inline-modal-or-inline-expansion-or-navigates-to-youtube",
+      "featureTitle": "Add a simple “Videos” section that showcases multiple video entries derived from the channel link using a maintainable approach that works without a YouTube Data API key (e.g., a curated list of video URLs/titles managed in the frontend). Each entry must render a title and a play action that opens an embedded player (inline modal or inline expansion) or navigates to YouTube.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/VideoPlayerModal.tsx",
+        "frontend/src/components/VideosSection.tsx",
+        "frontend/src/content/videos.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-apply-a-coherent-visual-theme-across-the-site-colors-typography-spacing-and-components-suitable-for-a-creator-youtube-channel-landing-page-use-a-distinct-style-that-is-not-blue-purple-led-for-example-a-dark-charcoal-base-with-warm-amber-accents-and-high-contrast-typography-ensure-consistent-styling-for-buttons-section-headers-cards-and-the-navigation-footer",
+      "featureTitle": "Apply a coherent visual theme across the site (colors, typography, spacing, and components) suitable for a creator/YouTube channel landing page. Use a distinct style that is not blue/purple-led; for example, a dark charcoal base with warm amber accents and high-contrast typography. Ensure consistent styling for buttons, section headers, cards, and the navigation/footer.",
+      "files": [
+        "frontend/index.html",
+        "frontend/src/components/Footer.tsx",
+        "frontend/src/components/Header.tsx",
+        "frontend/src/index.css"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-basic-seo-and-share-metadata-for-the-site-page-title-description-and-social-preview-meta-tags-using-english-text-that-references-fahimkt-and-the-youtube-channel-and-ensure-the-channel-url-is-included-somewhere-in-the-metadata-or-visible-content",
+      "featureTitle": "Add basic SEO and share metadata for the site (page title, description, and social preview meta tags) using English text that references FahimKT and the YouTube channel, and ensure the channel URL is included somewhere in the metadata or visible content.",
+      "files": [
+        "frontend/index.html",
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-required-generated-image-assets-to-the-project-under-frontend-public-assets-generated-and-render-them-in-the-ui-logo-in-header-footer-hero-background-or-hero-graphic-on-the-homepage-and-favicon",
+      "featureTitle": "Add required generated image assets to the project under frontend/public/assets/generated and render them in the UI (logo in header/footer, hero background or hero graphic on the homepage, and favicon).",
+      "files": [
+        "frontend/index.html",
+        "frontend/src/App.tsx",
+        "frontend/src/components/Footer.tsx",
+        "frontend/src/components/Header.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    }
+  ]
+}
